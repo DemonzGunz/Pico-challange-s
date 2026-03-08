@@ -23,6 +23,7 @@ Pico challenge documentation
 
 -Final flag put together will be With all of the combined parts of the flag picoCTF{us3_y0urlinux_sk1lls_cedfa5fb}
 
-<img width="1667" height="567" alt="image" src="https://github.com/user-attachments/assets/2004a127-28c5-4666-87d6-20b834b2724f" />
+<img width="1669" height="572" alt="image" src="https://github.com/user-attachments/assets/915eea23-dab2-4b29-8fa8-ac98b474a743" />
+
 
 Lesson learned If you do not know it do not be afraid to research it.
